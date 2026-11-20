@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 data/request_count.json
+data/papers/
+data/text/

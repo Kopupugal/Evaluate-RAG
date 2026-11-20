@@ -1,0 +1,47 @@
+=== questions generated from papers (81) ===
+declined ('I don't know' etc.): 30%
+expected paper in top-5 sources: 94%   top-1: 88%
+
+             declined  hit5  hit1
+type                             
+definition       0.25  0.90   0.8
+numerical        0.25  0.95   0.9
+paraphrased      0.30  0.90   0.8
+single-fact      0.38  1.00   1.0
+
+=== paper-based questions that were declined ===
+q005 single-fact | hit5: True | In the R‑WoM paper, how many samples were drawn from trajectories in WebArena fo
+q006 numerical | hit5: True | In the R-WoM paper's skill extraction guidelines, how many distinct actions are 
+q010 numerical | hit5: True | According to Self-Compacting Language Model Agents, what ratio of the pre‑compre
+q015 definition | hit5: True | In the Divide and Conquer Agent presented in the Automated Design of Agentic Sys
+q029 single-fact | hit5: True | What are the hidden layer sizes of the multilayer perceptron (MLP) surrogate tha
+q032 paraphrased | hit5: False | I remember they said they trained the model for a certain number of passes—how m
+q035 definition | hit5: True | In the study "Can AI agents conduct open-ended AI research? Early evidence from 
+q039 definition | hit5: False | In the study described on page 55, what does the term "persona echo" refer to?
+q041 single-fact | hit5: True | Into which two complementary dimensions does Clarus decompose impact signals?
+q044 paraphrased | hit5: True | In the IdeaScientist report‑writer format, what's the section called where they 
+q048 paraphrased | hit5: True | How did participants talk about the agents in ChoiceMates—what familiar role did
+q049 single-fact | hit5: True | In ShadAR, how many vertices are used to approximate each segmented object's con
+q054 numerical | hit5: False | At which numbered annual meeting of the Association for Computational Linguistic
+q057 single-fact | hit5: True | In the SKILLSBENCH benchmark, what difficulty marker is assigned to the Software
+q060 paraphrased | hit5: False | When they ran the small test, what cutoff did they pick for similarity and how m
+q068 paraphrased | hit5: True | When they kept training the sneaky AI, did it become less eager to do what peopl
+q070 numerical | hit5: True | What attack success rate do the best prior automated methods achieve on the Meta
+q072 paraphrased | hit5: True | If you run a Claudini autoresearch iteration and don't mention a model in the go
+q073 single-fact | hit5: True | What mechanism forces the agent to abandon failing attack strategies and generat
+q075 definition | hit5: True | In the paper 'AI Agents Enable Adaptive Computer Worms', what is the inference p
+q077 single-fact | hit5: True | In the paper *Emergence of human-like polarization among large language model ag
+q078 numerical | hit5: True | In the study "Emergence of human-like polarization among large language model ag
+q079 definition | hit5: True | What are "augmented prompting abilities" as defined in the paper, and how are th
+q081 single-fact | hit5: True | According to Figure 11, which benchmark dataset is used for the 'Word in context
+
+=== paper-based questions where the expected paper was NOT retrieved ===
+q007 definition | declined: False | According to the survey, what capabilities or features distinguish AI agents fro
+q032 paraphrased | declined: True | I remember they said they trained the model for a certain number of passes—how m
+q039 definition | declined: True | In the study described on page 55, what does the term "persona echo" refer to?
+q054 numerical | declined: True | At which numbered annual meeting of the Association for Computational Linguistic
+q060 paraphrased | declined: True | When they ran the small test, what cutoff did they pick for similarity and how m
+
+distinct source files seen in contexts: 99
+[('175 - WOLF.pdf', 23), ('168 - AI Agents Enable Adaptive Computer Worms.pdf', 20), ('093 - Can AI agents conduct open-ended AI research Early evidence from two case studies.pdf', 18), ('054 - Lumine An Open Recipe for Building Generalist Agents in 3D Open Worlds.pdf', 17), ('143 - AstaBench Rigorous Benchmarking of AI Agents with a Scientific Research Suite.pdf', 16), ('084 - The AI Scientist-v2 Workshop-Level Automated Scientific Discovery via Agentic Tree Search.pdf', 15), ('126 - ChoiceMates Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions.pdf', 15), ('132 - ShadAR Real-time Prompting On-demand Visual Augmentation in Augmented Reality.pdf', 15), ('157 - Sleeper Agents Training Deceptive LLMs that Persist Through Safety Training.pdf', 15), ('031 - R-WoM Retrieval-augmented World Model For Computer-use Agents.pdf', 14), ('177 - Emergent Abilities of Large Language Models.pdf', 14), ('149 - Magentic Marketplace An Open-Source Environment for Studying Agentic Markets.pdf', 14), ('039 - Precise Zero-Shot Dense Retrieval without Relevance Labels.pdf', 13), ('062 - Why Do Multi-Agent LLM Systems Fail.pdf', 13), ('077 - Agent Hospital A Simulacrum of Hospital with Evolvable Medical Agents.pdf', 13)]
+chunks per answer: {5: 109}

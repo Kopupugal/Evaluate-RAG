@@ -1,0 +1,31 @@
+file  pages  chars  title
+028   11     41197   Precise Zero-Shot Dense Retrieval without Relevance Lab
+031   25     81105   R-WoM: Retrieval-augmented World Model For Computer-use
+032   13     50509   The Landscape of Emerging AI Agent Architectures for Re
+042   25     79608   Self-Compacting Language Model Agents
+046   34     117630  Automated Design of Agentic Systems
+054   51     177938  Lumine: An Open Recipe for Building Generalist Agents i
+062   47     135672  Why Do Multi-Agent LLM Systems Fail?
+068   22     130349  Generative Agents: Interactive Simulacra of Human Behav
+077   29     91021   Agent Hospital: A Simulacrum of Hospital with Evolvable
+079   46     103120  Modeling Earth-Scale Human-Like Societies with One Bill
+084   69     194209  The AI Scientist-v2: Workshop-Level Automated Scientifi
+092_2 35     118547  Can AI agents conduct open-ended AI research? Early evi
+094   63     222002  What Happens During Autonomous Deep Research After the 
+096   28     103375  Clarus: Coordinating Autonomous Research Agents toward 
+107   36     128872  IdeaScientist: Orchestrating Agents for Grounded Scient
+125   25     124562  ChoiceMates: Supporting Unfamiliar Online Decision-Maki
+131   14     73736   ShadAR: Real-time Prompting On-demand Visual Augmentati
+133   11     39797   G-Eval: NLG Evaluation using GPT-4 with Better Human Al
+141   42     130208  SkillsBench: Benchmarking How Well Agent Skills Work Ac
+142   88     280048  AstaBench: Rigorous Benchmarking of AI Agents with a Sc
+148   19     72495   Magentic Marketplace: An Open-Source Environment for St
+150   24     84126   SWE-rebench V2: Language-Agnostic SWE Task Collection a
+156   71     229255  Sleeper Agents: Training Deceptive LLMs that Persist Th
+165   28     91244   Claudini: Autoresearch Discovers State-of-the-Art Adver
+167   49     175743  AI Agents Enable Adaptive Computer Worms
+175   72     189764  Emergence of human-like polarization among large langua
+176   30     94201   Emergent Abilities of Large Language Models
+
+papers extracted: 27
+suspicious (under 5000 chars): []

@@ -1,0 +1,41 @@
+Num,Title,URL,Category,Group
+1,Attention Is All You Need,https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf,Fundamentals,Fundamentals
+10,Measuring AI agent autonomy in practice,https://www.anthropic.com/research/measuring-agent-autonomy,Fundamentals,Fundamentals
+12,A warning about ‘model welfare’,https://mustafa-suleyman.ai/a-warning-about-model-welfare,Fundamentals,Fundamentals
+20,When combinations of humans and AI are useful: A systematic review and meta-analysis,https://doi.org/10.1038/s41562-024-02024-1,(Design for) Human-AI Interaction,(Design for) Human-AI Interaction
+21,Guidelines for Human-AI Interaction,https://dl.acm.org/doi/10.1145/3290605.3300233,(Design for) Human-AI Interaction,(Design for) Human-AI Interaction
+28,Precise Zero-Shot Dense Retrieval without Relevance Labels,https://arxiv.org/pdf/2212.10496,Retrieval-Augmented Generation,Retrieval-Augmented Generation
+31,R-WoM: Retrieval-augmented World Model For Computer-use Agents,https://arxiv.org/abs/2510.11892,Retrieval-Augmented Generation,Retrieval-Augmented Generation
+32,"The Landscape of Emerging AI Agent Architectures for Reasoning, Planning, and Tool Calling: A Survey",https://arxiv.org/abs/2404.11584,Building Agents,Building Agents
+42,Self-Compacting Language Model Agents,https://arxiv.org/abs/2606.23525,Building Agents,Building Agents
+43,Agent Harness for Large Language Model Agents: A Survey,https://www.preprints.org/manuscript/202604.0428/v1,Building Agents,Building Agents
+45,Agentless: Demystifying LLM-based Software Engineering Agents,https://dl.acm.org/doi/10.1145/3715754,Building Agents,Building Agents
+46,Automated Design of Agentic Systems,https://arxiv.org/abs/2408.08435 ,Self-improvement/Evolution,Other
+54,Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds,https://arxiv.org/abs/2511.08892,Building Agents,Building Agents
+62,Why Do Multi-Agent LLM Systems Fail?,https://arxiv.org/abs/2503.13657 ,Building Agents,Building Agents
+68,Generative Agents: Interactive Simulacra of Human Behavior,https://arxiv.org/abs/2304.03442,Applications: Simulations,Applications: Simulations
+77,Agent Hospital: A Simulacrum of Hospital with Evolvable Medical Agents,https://arxiv.org/abs/2405.02957,Applications: Simulations,Applications: Simulations
+79,Modeling Earth-Scale Human-Like Societies with One Billion Agents,https://arxiv.org/abs/2506.12078,Applications: Simulations,Applications: Simulations
+83,Towards autonomous medical artificial intelligence agents,https://www.nature.com/articles/s41586-026-10675-5,Applications: Healthcare,Other
+84,The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,https://arxiv.org/abs/2504.08066,Applications: Science,Applications: Science
+92,Reimagining research papers as interactive and reliable AI agents,https://www.nature.com/articles/s41586-026-11044-y,Applications: Science,Applications: Science
+92,Can AI agents conduct open-ended AI research? Early evidence from two case studies,https://arxiv.org/abs/2607.27191,Applications: Science,Applications: Science
+94,What Happens During Autonomous Deep Research After the User Steps Away?,https://arxiv.org/abs/2609.33509,Applications: Science,Applications: Science
+96,Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration,https://arxiv.org/abs/2606.30246,Applications: Science,Applications: Science
+107,IdeaScientist: Orchestrating Agents for Grounded Scientific Ideation,https://arxiv.org/abs/2610.04074,Applications: Science,Applications: Science
+121,Cradle: Empowering Foundation Agents towards General Computer Control,https://openreview.net/forum?id=6CAgbrjHTc,Applications: Computer Use,Other
+125,ChoiceMates: Supporting Unfamiliar Online Decision-Making with Multi-Agent Conversational Interactions,https://arxiv.org/abs/2310.01331,Applications: Decision-Making,Other
+128,The potential existential threat of large language models to online survey research,https://www.pnas.org/doi/10.1073/pnas.2518075122,Applications: Survey Research,Other
+131,ShadAR: Real-time Prompting On-demand Visual Augmentation in Augmented Reality,https://arxiv.org/abs/2610.19998,Applications: Augmented Reality,Other
+133,G-Eval: NLG Evaluation using GPT-4 with Better Human Alignment,https://arxiv.org/abs/2303.16634,Evaluating Agents,Evaluating Agents
+141,SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks,https://arxiv.org/abs/2602.12670,Evaluating Agents,Evaluating Agents
+142,AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite,https://arxiv.org/abs/2510.21652,Evaluating Agents,Evaluating Agents
+148,Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets,https://arxiv.org/abs/2510.25779,Evaluating Agents,Evaluating Agents
+150,SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale,https://arxiv.org/abs/2602.23866,Evaluating Agents,Evaluating Agents
+156,Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training,https://arxiv.org/abs/2401.05566,Challenges: Safety and Security,Challenges: Safety and Security
+165,Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs,https://arxiv.org/abs/2603.24511 ,Challenges: Safety and Security,Challenges: Safety and Security
+167,AI Agents Enable Adaptive Computer Worms,https://arxiv.org/abs/2606.03811,Challenges: Safety and Security,Challenges: Safety and Security
+171,Ethical Coordination of LLM Multi-Agent Systems,https://www.mdpi.com/2079-9292/15/11/2278,Challenges: Other,Challenges: Other
+174,WOLF: Werewolf-based Observations for LLM Deception and Falsehoods,https://openreview.net/forum?id=ERw9r7wPzl ,Challenges: Other,Challenges: Other
+175,Emergence of human-like polarization among large language model agents,https://arxiv.org/abs/2501.05171,Emergent Abilities and World Models,Emergent Abilities and World Models
+176,Emergent Abilities of Large Language Models,https://arxiv.org/abs/2206.07682,Emergent Abilities and World Models,Emergent Abilities and World Models

@@ -1,0 +1,59 @@
+questions checked: 80
+
+evidence in retrieved chunks  False  True 
+declined                                  
+False                            18     38
+True                             22      2
+
+evidence retrieved by type:
+type
+definition     0.50
+numerical      0.60
+paraphrased    0.32
+single-fact    0.57
+
+=== GENERATOR REFUSALS: evidence was retrieved but the answer declined ===
+q006 1.0 numerical | In the R-WoM paper's skill extraction guidelines, how many distinct actions are 
+q081 1.0 single-fact | According to Figure 11, which benchmark dataset is used for the 'Word in context
+
+=== RETRIEVAL GAPS: evidence not retrieved ===
+q001 0.15 answered | Which unsupervised contrastively learned encoder does HyDE use to encode the gen
+q004 0.18 answered | When R‑WoM comes up with several possible actions, how does it decide which one 
+q005 0.0 declined | In the R‑WoM paper, how many samples were drawn from trajectories in WebArena fo
+q007 0.0 answered | According to the survey, what capabilities or features distinguish AI agents fro
+q010 0.0 declined | According to Self-Compacting Language Model Agents, what ratio of the pre‑compre
+q014 0.0 answered | In the citation for Shengran Hu, Ran Cheng, Cheng He, Zhichao Lu, Jing Wang, and
+q015 0.05 declined | In the Divide and Conquer Agent presented in the Automated Design of Agentic Sys
+q016 0.07 answered | In a laid‑back way, how does Lumine remember what it’s seen recently and also ke
+q020 0.05 answered | If the math problem can’t be solved just by writing code or just by reasoning, w
+q023 0.0 answered | In the Generative Agents system, what is a "reflection" and how does it function
+q029 0.0 declined | What are the hidden layer sizes of the multilayer perceptron (MLP) surrogate tha
+q032 0.0 declined | I remember they said they trained the model for a certain number of passes—how m
+q035 0.0 declined | In the study "Can AI agents conduct open-ended AI research? Early evidence from 
+q037 0.0 answered | In the human evaluation of the autonomous deep research study (What Happens Duri
+q038 0.0 answered | In the study “What Happens During Autonomous Deep Research After the User Steps 
+q039 0.0 declined | In the study described on page 55, what does the term "persona echo" refer to?
+q040 0.0 answered | According to Clarus, what four big shortcomings does it say we have to fix when 
+q041 0.0 declined | Into which two complementary dimensions does Clarus decompose impact signals?
+q043 0.11 answered | What is the Svalbard Idea Vault and what three purposes does it serve in the Ide
+q044 0.0 declined | In the IdeaScientist report‑writer format, what's the section called where they 
+q047 0.0 answered | In the ChoiceMates study, what is the "Multiagent Wizard" and what does it do?
+q048 0.0 declined | How did participants talk about the agents in ChoiceMates—what familiar role did
+q049 0.0 declined | In ShadAR, how many vertices are used to approximate each segmented object's con
+q054 0.46 declined | At which numbered annual meeting of the Association for Computational Linguistic
+q056 0.0 answered | When SkillsBench runs a task, what simple automatic method does it use to figure
+q057 0.0 declined | In the SKILLSBENCH benchmark, what difficulty marker is assigned to the Software
+q058 0.0 answered | How many agent classes are included in the agent-baselines Agents Suite describe
+q060 0.0 declined | When they ran the small test, what cutoff did they pick for similarity and how m
+q067 0.03 answered | In the paper *Sleeper Agents: Training Deceptive LLMs that Persist Through Safet
+q068 0.0 declined | When they kept training the sneaky AI, did it become less eager to do what peopl
+q070 0.0 declined | What attack success rate do the best prior automated methods achieve on the Meta
+q072 0.0 declined | If you run a Claudini autoresearch iteration and don't mention a model in the go
+q073 0.0 declined | What mechanism forces the agent to abandon failing attack strategies and generat
+q074 0.0 answered | In the AI Agents Enable Adaptive Computer Worms study, what is the maximum diffe
+q075 0.0 declined | In the paper 'AI Agents Enable Adaptive Computer Worms', what is the inference p
+q076 0.25 answered | In the experiment where the LLM agents discuss political topics, how many agents
+q077 0.0 declined | In the paper *Emergence of human-like polarization among large language model ag
+q078 0.0 declined | In the study "Emergence of human-like polarization among large language model ag
+q079 0.0 declined | What are "augmented prompting abilities" as defined in the paper, and how are th
+q080 0.0 answered | In the study on emergent abilities of large language models, what did the resear
