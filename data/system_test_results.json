@@ -1,0 +1,29 @@
+[
+  {
+    "test": "chat_repeat",
+    "requests": 3,
+    "statuses": {
+      "200": 3
+    },
+    "uncached_median_s": null,
+    "uncached_p95_s": null
+  },
+  {
+    "test": "context_repeat",
+    "requests": 3,
+    "statuses": {
+      "200": 3
+    },
+    "uncached_median_s": null,
+    "uncached_p95_s": null
+  },
+  {
+    "test": "malformed_context",
+    "requests": 1,
+    "statuses": {
+      "400": 1
+    },
+    "uncached_median_s": null,
+    "uncached_p95_s": null
+  }
+]

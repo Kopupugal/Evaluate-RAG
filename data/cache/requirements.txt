@@ -1,6 +1,0 @@
-ragas
-openai
-langchain-openai
-python-dotenv
-requests
-pandas

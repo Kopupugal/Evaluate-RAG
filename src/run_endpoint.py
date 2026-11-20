@@ -1,14 +1,18 @@
 import json
 import time
 import statistics
+from pathlib import Path
 import pandas as pd
 from client import call
 
-draft = pd.read_csv("data/testset_draft.csv")
-keep = pd.to_numeric(draft["keep"], errors="coerce").fillna(1) != 0
-draft = draft[keep][["qid", "type", "question", "reference_answer"]]
-hard = pd.read_csv("data/hard_questions.csv")[["qid", "type", "question", "reference_answer"]]
-tests = pd.concat([draft, hard], ignore_index=True)
+cols = ["qid", "type", "question", "reference_answer"]
+draft = pd.read_csv("data/testset_reviewed.csv", dtype=object).fillna("")
+draft = draft[draft["keep"] != "0"][cols]
+hard = pd.read_csv("data/hard_questions.csv")[cols]
+frames = [draft, hard]
+if Path("data/unnamed_questions.csv").exists():
+    frames.append(pd.read_csv("data/unnamed_questions.csv")[cols])
+tests = pd.concat(frames, ignore_index=True)
 
 records = []
 for i, r in tests.iterrows():
