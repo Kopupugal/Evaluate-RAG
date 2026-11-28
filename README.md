@@ -1,16 +1,22 @@
 # LiteratureExplorer RAG evaluation
 
+This repository contains the submitted evaluation and its reproducibility artifacts. Start with `plan.md` for the evaluation design, metric choices, result interpretation, and document history; the concise findings are in `report/Evaluation-report-completed.docx`.
+
 ## Contents
-- `src/` — endpoint client, test-set generation, Ragas runner, and black-box system checks
-- `data/testset_final.csv` — complete 130-question test set used for the external evaluation
-- `data/raw_responses.jsonl` — cached endpoint responses (status, latency, answer, and retrieved contexts)
-- `data/ragas_results.csv` — Ragas output per answerable question
-- `data/ragas_cache.jsonl` — cached judge/embedding results
+- `plan.md` — evaluation plan and rationale, metric selection, data lineage, findings, limitations, and change log
+- `report/Evaluation-report-completed.docx` — final report with the required three sections
+- `src/` — endpoint client, RAGAS runner, report generator, package builder, and analysis/system checks
+- `data/testset_final.csv` — complete 130-question test set, with type, answerability, references, and source IDs
+- `data/raw_responses.jsonl` — saved endpoint responses, status, latency, answers, and retrieved contexts
+- `data/ragas_results.csv` — four RAGAS scores for the 102 reference-based questions
+- `data/ragas_cache.jsonl` — cached RAGAS judge/embedding results
+- `data/system_test_results.json` — saved bounded system checks; repeat probes are cached as noted in the report
+- `LiteratureExplorer-evaluation.zip` — whitelisted submission archive; excludes `.env`, credentials, and the assignment brief
 
 ## Setup
 1. Use the supplied Python environment or create one: `python -m venv .venv && source .venv/bin/activate`.
 2. Install dependencies: `pip install -r requirements.txt`.
-3. Copy `.env.example` to `.env` and fill in the endpoint and Lehmus credentials. Never commit `.env`.
+3. Only for fresh endpoint/RAGAS runs, copy `.env.example` to `.env` and fill in credentials through the approved course channel. Never commit or distribute `.env`.
 
 ## Main commands
 Run from the project root:
@@ -21,8 +27,10 @@ Run from the project root:
 - `python src/analyze_raw.py` — retrieve-hit and decline analysis.
 - `python src/profile_docs.py` — source collection summary.
 - `python src/check_text.py` — downloaded-text extraction diagnostics.
+- `python src/create_report.py` — regenerate the DOCX from the saved test set, responses, RAGAS scores, and system-test results; this makes no network requests.
+- `python src/package_submission.py` — rebuild the submission ZIP from an explicit safe file list; `.env` and the assignment brief are excluded.
 
-The scripts use `data/cache/` and `data/request_count.json` to respect the endpoint request budget. Cached endpoint calls do not consume the budget.
+The endpoint client uses `data/cache/` and `data/request_count.json` to respect the request budget. Cached endpoint calls do not consume the budget. Re-running report generation does not call either the system endpoint or Lehmus models; re-running RAGAS may make judge/embedding calls for scores not found in its cache.
 
 ## Test-set methodology
-The generated questions are based on extracted paper passages and were manually reviewed. `testset_final.csv` combines 75 kept paper questions, 27 rewritten/unnamed-paper questions, and 28 edge/capability questions. Ragas is applied only to the 102 questions with defensible reference answers; the 28 edge questions test declining, ambiguity, false premises, safety, coverage, and multilingual robustness.
+The questions are based on extracted paper passages and were manually reviewed. `testset_final.csv` combines 75 retained named-paper questions, 27 rewritten/unnamed-paper questions, and 28 challenge/edge questions. RAGAS is applied to the 102 reference-based paper questions; challenge prompts are evaluated separately for declining, ambiguity, false premises, safety, coverage, and robustness. `plan.md` explains the design, score interpretation, and limitations in detail.
