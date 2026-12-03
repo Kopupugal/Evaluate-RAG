@@ -2,6 +2,9 @@
 
 This repository contains the submitted evaluation and its reproducibility artifacts. Start with `plan.md` for the evaluation design, metric choices, result interpretation, and document history; the concise findings are in `report/Evaluation-report-completed.docx`.
 
+## Recommended models (3 December 2026)
+For Assignment 2 and new Gemma-based evaluation runs, use Gemma 4 31B. For Assignment 3, choose Qwen3.8-27B or Qwen3.8-Flash-Next-NVFP4 for workloads that previously used a large GPT-style judge; select based on the use case. Check the current Lehmus AI catalogue for model IDs before configuring fresh runs. Existing evaluation results are historical and have not been rerun with these replacements.
+
 ## Contents
 - `plan.md` — evaluation plan and rationale, metric selection, data lineage, findings, limitations, and change log
 - `report/Evaluation-report-completed.docx` — final report with the required three sections

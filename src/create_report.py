@@ -170,9 +170,12 @@ def main():
                     run.font.size = Pt(8)
 
     doc.add_paragraph(
-        "GPT OSS 120B (Lehmus AI) was the primary LLM judge; Gemma4 26B was used for trials. The Lehmus embedding "
-        "model was used where RAGAS required embeddings. The system under test uses Titan Text Embeddings v2 and Amazon "
-        "Nova Lite v1:0. See plan.md for metric selection, data lineage, commands, and artifact inventory."
+        "Historical evaluation results have not been regenerated with current model recommendations. "
+        "For new Assignment 2 runs, use Gemma 4 31B. For Assignment 3, choose Qwen3.8-27B or "
+        "Qwen3.8-Flash-Next-NVFP4 according to the use case; check the Lehmus AI catalogue for current API IDs. "
+        "The Lehmus embedding model was used where RAGAS "
+        "required embeddings. The system under test uses Titan Text Embeddings v2 and Amazon Nova Lite v1:0. "
+        "See plan.md for metric selection, data lineage, commands, and artifact inventory."
     )
 
     doc.add_heading("Findings", level=1)

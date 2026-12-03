@@ -1,7 +1,6 @@
 # Evaluation plan and execution record
 
 > **Record status:** This document consolidates the plan and decisions used for the completed evaluation. It was written after the evaluation to make the reasoning and artifact trail explicit; it is not presented as a timestamped planning note from before execution.
-
 ## 1. Objective and evaluation plan
 
 The assignment asks for two kinds of evidence: (1) evaluate answer/retrieval outputs with RAGAS, and (2) test the RAG API as a black box. The plan was therefore to keep output quality and system behavior distinct:
@@ -35,7 +34,7 @@ The selected metrics answer different questions about the RAG pipeline. Scores a
 | **Context Precision** | Whether retrieved contexts are relevant to the reference answer and ranked usefully | Diagnoses retrieval noise/order, not just answer wording | Depends on reference quality and the judge’s relevance decisions |
 | **Context Recall** | Whether retrieved contexts cover information needed for the reference answer | Identifies evidence coverage gaps that can explain incomplete answers | It is not a direct measure of generated-answer correctness |
 
-**Models:** GPT OSS 120B (Lehmus AI) was configured as the primary LLM judge; Gemma4 26B was used for trial runs. The Lehmus embedding model was supplied to RAGAS metrics requiring embeddings. These evaluation models are distinct from the system-under-test models (Titan Text Embeddings v2 and Amazon Nova Lite v1:0).
+**Model recommendations for new runs:** use Gemma 4 31B for Assignment 2 and Gemma-based evaluation. For Assignment 3, select Qwen3.8-27B or Qwen3.8-Flash-Next-NVFP4 according to the use case. Check the current Lehmus AI catalogue for the corresponding API model IDs before configuring a run. The recorded evaluation predates these recommendations; its scores are historical and have not been regenerated with the replacement models. These evaluation models are distinct from the system-under-test models (Titan Text Embeddings v2 and Amazon Nova Lite v1:0).
 
 **Metrics/approaches not selected:** Answer Semantic Similarity alone would compare answer meaning with a reference but would not identify whether the response is grounded in the retrieved contexts or whether retrieval itself is useful; the selected suite covers those separate dimensions. A separate reference-based answer-correctness score could be added in a follow-up, but was not part of this bounded metric set. Specialized NLI/aspect metrics were not used because no independent aspect rubric was defined. RAGAS synthetic generation was not used for the final test set: the assignment calls for deciding what applies, and the final manually filtered paper-based set is less directly coupled to the system’s own generated answers.
 
